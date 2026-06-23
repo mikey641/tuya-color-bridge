@@ -1,0 +1,12 @@
+# real config with secrets + personal device IDs
+config.json
+
+# generated output
+ha_tuya_color.yaml
+
+# runtime logs
+*.log
+
+# python
+__pycache__/
+*.pyc

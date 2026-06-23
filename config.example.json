@@ -1,0 +1,14 @@
+{
+  "token": "CHANGE_ME_to_a_long_random_secret",
+  "host": "0.0.0.0",
+  "port": 8765,
+  "package": "com.tuya.smartlife",
+  "frida_server": "frida-server16",
+  "avd": "YOUR_AVD_NAME",
+  "emulator_bin": "/opt/homebrew/share/android-commandlinetools/emulator/emulator",
+  "splash_activity": "com.smart.ThingSplashActivity",
+  "bridge_url": "http://host.docker.internal:8765",
+  "bulbs": [
+    {"device": "bfXXXXXXXXXXXXXXXX", "name": "My Light", "ha_entity": "light.my_light"}
+  ]
+}
